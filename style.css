@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    color: #17233c;
+}
+
+header {
+    background: #101d3a;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #42c5f5;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #42c5f5;
+}
+
+button {
+    background: #176b9b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #101d3a;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101d3a, #176b9b);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 270px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0001;
+}
+
+.card h3 {
+    color: #176b9b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 13px;
+    margin: 12px auto;
+    border: 1px solid #ccd2dc;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 120px;
+}
+
+.notice-form {
+    margin-top: 30px;
+}
+
+.notice {
+    background: white;
+    padding: 18px;
+    margin: 12px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+footer {
+    background: #101d3a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
